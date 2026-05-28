@@ -1,3 +1,8 @@
+<<<<<<< Updated upstream
 bulb_01=ON
 fan_01=ON
+=======
+bulb_01=OFF
+fan_01=OFF
+>>>>>>> Stashed changes
 blind_01=PARAR
