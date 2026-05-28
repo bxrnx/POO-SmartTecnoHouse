@@ -1,0 +1,3 @@
+bulb_01=ON
+fan_01=ON
+blind_01=PARAR
